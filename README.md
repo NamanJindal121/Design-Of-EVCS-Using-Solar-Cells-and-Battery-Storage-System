@@ -1,7 +1,7 @@
-# [Design of EVCS Using Solar Cells and Battery Storage System.
+# Design of EVCS Using Solar Cells and Battery Storage System.
 
 ## Overview
-[This repository contains the MATLAB and Simulink models for a grid-connected Hybrid Electric Vehicle Charging Station (EVCS).The proposed infrastructure integrates a 45 kWp Solar PV array and a Battery Energy Storage System (BESS) designed to serve a daily load of approximately 20 vehicles. 
+This repository contains the MATLAB and Simulink models for a grid-connected Hybrid Electric Vehicle Charging Station (EVCS).The proposed infrastructure integrates a 45 kWp Solar PV array and a Battery Energy Storage System (BESS) designed to serve a daily load of approximately 20 vehicles. 
 
 The project features two primary simulation environments: a Rule-Based Energy Management System (EMS) for daily operational resilience, and a Smart Charging/V2G model for economic optimization.
 
