@@ -22,7 +22,10 @@ for i = 1:length(sizes_to_test)
     simOut = sim('EV_Project_modified_diff_model.slx');
     
     % Get the V2G Revenue from the simulation
-    daily_revenue = simOut.Profit_Result(end);
+    % Works whether To Workspace saves a timeseries or a plain array
+    r = simOut.Profit_Result;
+    if isa(r, 'timeseries'), r = r.Data; end
+    daily_revenue = r(end);
     
     % COST CALCULATION (The Engineering Part)
     % A real battery costs ~$150 per kWh.

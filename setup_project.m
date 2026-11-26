@@ -1,6 +1,7 @@
 %% MASTER SETUP SCRIPT
 % Run this ONCE before opening Simulink.
 clearvars; clc; disp('Initializing Project...');
+rng(1); % fixed random seed -> same data & results every run
 
 %% STEP 1: Create the Weather Data (Excel)
 % Simulate a 24-hour day (0 to 1440 minutes)
@@ -39,3 +40,8 @@ weights = X_Matrix \ Load_Train;
 disp('AI Model Trained. Variable "weights" is ready.');
 disp('-----------------------------------------------');
 disp('READY! You can now open and run your Simulink model.');
+
+%% STEP 3: Default battery size for running the Smart model directly
+% (batter_size_optimiser.m overrides this for each size it tests)
+Bat_Size = 120; % [kWh]
+disp('Bat_Size = 120 kWh set.');
